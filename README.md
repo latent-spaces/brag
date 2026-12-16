@@ -18,15 +18,13 @@ The skill stays free and open source. Install it below and run it yourself anyti
 
 ## New: `/brag-slim`
 
-**The same /brag, rebuilt lean for Opus 5.5, Sonnet 5.5 and Fable 5.2.**
-
-A smooth launch video, designed for your specific project, with its own soundtrack and share copy.
+**`/brag-slim` gives the latest models more creative control.** The model designs the visuals, composes the soundtrack, and edits them into a launch video for your project.
 
 No Hyperframes, no bundled assets, same creative rules.
 
-Just tell Claude: *let's /brag about this.*
+Just tell your agent: *let's /brag about this.*
 
-On Opus 5.5, Sonnet 5.5 or Fable 5.2, `/brag` switches to `/brag-slim` automatically. Run `/brag --full` to keep the classic Hyperframes workflow.
+On GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5 or Fable 5.2, `/brag` switches to `/brag-slim` automatically. Use `/brag --full` for the Hyperframes workflow or `/brag --voice` for narration.
 
 **Install just `/brag-slim`:**
 
@@ -136,7 +134,7 @@ You get a `brag-output/` folder with the plan, a composition brief, share copy, 
 ## What's in this repo
 
 - `skills/brag/` — the skill, references, and bundled music + SFX
-- `skills/brag-slim/` — `/brag-slim`, the single-file skill for Claude Opus 5.5, Sonnet 5.5 and Fable 5.2
+- `skills/brag-slim/` — `/brag-slim`, the single-file skill for GPT‑6.3 Astra, Claude Opus 5.5, Sonnet 5.5 and Fable 5.2
 - `examples/` — fake product sites used as a benchmark suite
 - `docs/` — the launch site (GitHub Pages)
 - `plugin.json` — portable Agent Plugins manifest
