@@ -24,7 +24,7 @@ No Hyperframes, no bundled assets, same creative rules.
 
 Just tell your agent: *let's /brag about this.*
 
-On GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5 or Fable 5.2, `/brag` switches to `/brag-slim` automatically. Use `/brag --full` for the Hyperframes workflow or `/brag --voice` for narration.
+When your agent can identify its active model as GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5, or Fable 5.2, `/brag` switches to `/brag-slim` automatically. You can also invoke `/brag-slim` directly. Use `/brag --full` for the Hyperframes workflow or `/brag --voice` for narration.
 
 **Install just `/brag-slim`:**
 
