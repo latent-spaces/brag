@@ -24,7 +24,7 @@ No Hyperframes, no bundled assets, same creative rules.
 
 Just tell your agent: *let's /brag about this.*
 
-When your agent can identify its active model as GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5, or Fable 5.2, `/brag` switches to `/brag-slim` automatically. You can also invoke `/brag-slim` directly. Use `/brag --full` for the Hyperframes workflow or `/brag --voice` for narration.
+When your agent can identify its active model as GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5, Fable 5.2, or a later version of any of them, `/brag` switches to `/brag-slim` automatically. You can also invoke `/brag-slim` directly. Use `/brag --full` for the Hyperframes workflow or `/brag --voice` for narration.
 
 **Install just `/brag-slim`:**
 
@@ -134,7 +134,7 @@ You get a `brag-output/` folder with the plan, a composition brief, share copy, 
 ## What's in this repo
 
 - `skills/brag/` — the skill, references, and bundled music + SFX
-- `skills/brag-slim/` — `/brag-slim`, the single-file skill for GPT‑6.3 Astra, Claude Opus 5.5, Sonnet 5.5 and Fable 5.2
+- `skills/brag-slim/` — `/brag-slim`, the single-file skill for GPT‑6.3 Astra, Claude Opus 5.5, Sonnet 5.5, Fable 5.2 and later versions
 - `examples/` — fake product sites used as a benchmark suite
 - `docs/` — the launch site (GitHub Pages)
 - `plugin.json` — portable Agent Plugins manifest
