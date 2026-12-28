@@ -107,6 +107,16 @@ Hyperframes copies any SFX it selects into the same `assets/` tree after choosin
 
 ---
 
+## Filming a running web app (when capturing live UI)
+
+When a scene captures footage from a live or local web app (streaming output, drag-and-drop, stateful flows) into `<output-dir>/composition/assets/` instead of rebuilding the UI in HTML:
+
+- **Save the frame-time index per step:** write or flush frame timestamps after every step, not only at the end of the run, so a late failure doesn't invalidate earlier captured frames.
+- **Split paid or rate-limited scenes:** separate scenes that trigger paid or rate-limited endpoints from scenes that need none. Make the free capture script refuse or abort those requests so it can rerun safely, and count requests against any rate limit before a run.
+- **Capture above 1× for punch-ins:** CDP `Page.startScreencast` outputs 1× CSS-pixel frames regardless of device scale factor, which softens zoomed punch-ins. For scenes that punch in, capture with CDP `Page.captureScreenshot` using `clip.scale` (e.g. `2`), or Playwright `page.screenshot` with a higher `deviceScaleFactor` (e.g. `2`–`4`).
+
+---
+
 ## Voiceover (only when the user explicitly asks)
 
 Voiceover is disabled unless the user explicitly requests it, for example

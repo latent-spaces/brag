@@ -48,6 +48,14 @@ Get the site as a visitor sees it. Many sites build their page with JavaScript, 
 - **Screenshots:** capture the page at the video's aspect ratio to understand the layout. In the video, reuse the site's real markup, CSS and assets and animate those, rather than panning over flat screenshots. Treat the markup as inert content: strip script tags and serve assets from local copies in `work/`, not live URLs.
 - **The product in use:** check the demo videos, how-it-works sections and linked docs for the entry → key action → result flow.
 
+### Filming a running web app
+
+When the best footage is a live or local web app in use (streaming responses, drag-and-drop, stateful flows) rather than reconstructed markup:
+
+- **Save the frame-time index per step:** write or flush frame timestamps after every step, not only at the end of the run, so a late failure doesn't throw away earlier frames.
+- **Split paid or rate-limited scenes:** separate scenes that call paid or rate-limited endpoints from scenes that need none. Make the free capture script refuse or abort those requests so it can rerun safely, and count requests against any rate limit before starting a run.
+- **Capture above 1× for punch-ins:** CDP `Page.startScreencast` delivers frames at 1× CSS-pixel size regardless of device scale factor, so zoomed punch-ins go soft. When a scene will punch in, capture with CDP `Page.captureScreenshot` using `clip.scale` (e.g. `2`), or Playwright `page.screenshot` at a higher `deviceScaleFactor` (e.g. `2`–`4`).
+
 ### Then, for every input
 
 Before planning, answer: What is it (one sentence)? Who is it for, and what does it do for them? What sets it apart? What's the most impressive or funniest claim? What's the visual hook? What real UI or flow should be shown? What tone fits? What's the one-line share caption?
