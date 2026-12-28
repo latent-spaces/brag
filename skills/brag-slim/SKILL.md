@@ -66,7 +66,7 @@ If the user points at one part — a new version, a new feature, one angle — m
 
 ## Creative laws
 
-- **Short.** 15–25 seconds; 18–22 is the sweet spot.
+- **Short.** 15–25 seconds; 18–22 is the sweet spot. An explicit `--duration` overrides this.
 - **Clear to a stranger.** After one viewing, someone who's never heard of it knows what it does, who it's for, and how to get it. Lead with that, not with how it's built.
 - **The hook is everything.** The first 2 seconds decide whether anyone keeps watching. Plan it first.
 - **Show the thing.** Reuse the real thing from the source — its UI, components, copy, images, videos and animations — rather than re-creating it. Rebuild only what you can't reuse. Prefer the working app doing its job over a landing page describing it. Small illustrative UI text is fine when showing the product in use (a filename, an "Exported" toast); invented claims, numbers, or testimonials are not. Never abstract filler. If the product displays data about people (messages, contacts, followers, customer, health or finance records), show the real interface with obviously placeholder records, never rows from the project's database or exports: the video is made to be shared, and those people never agreed to be in it.
