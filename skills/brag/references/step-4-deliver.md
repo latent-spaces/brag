@@ -166,5 +166,6 @@ After this step, `<output-dir>/` should contain:
 After everything is done, tell the user:
 - Where the video is (`<output-dir>/brag.mp4`)
 - Where the share copy is
+- If the video uses a bundled track, the credit to post with it: `Music: Sascha Ende, ende.app (CC BY 4.0)`. The license asks for it wherever the video is shared. Leave it out for `--no-music` or the user's own track.
 - One sentence on what the video does creatively
 - Optionally: offer to re-roll a scene, change tone, or try a different angle
