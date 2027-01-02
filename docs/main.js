@@ -80,6 +80,7 @@
   };
 
   document.querySelectorAll('.copy[data-copy]').forEach((btn) => {
+    const label = btn.textContent;
     btn.addEventListener('click', async () => {
       const text = btn.dataset.copy || '';
       let ok = false;
@@ -93,11 +94,10 @@
 
       if (ok) {
         btn.dataset.state = 'copied';
-        const orig = btn.textContent;
         btn.textContent = 'copied';
         setTimeout(() => {
           btn.dataset.state = '';
-          btn.textContent = orig;
+          btn.textContent = label;
         }, 1600);
       } else {
         // last resort: select the command so the user can copy it manually
