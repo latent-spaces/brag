@@ -52,7 +52,7 @@ codex plugin marketplace upgrade brag
 codex plugin add brag@brag
 ```
 
-The Codex plugin includes `/brag-slim` as well as `/brag`.
+Requires Codex CLI 0.142.0 or newer. The Codex plugin includes `/brag-slim` as well as `/brag`.
 
 **Claude Code:**
 
