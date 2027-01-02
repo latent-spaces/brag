@@ -148,6 +148,15 @@ Every brag video must show something real from the product. Options, in preferre
 
 Never fill scenes with abstract patterns, color washes, or generic motion graphics that could belong to any video.
 
+## Composing for vertical
+
+When the format is `vertical`, plan a new layout instead of cropping a landscape one:
+
+- **Large, centered hero.** Give the phone, card, or result view most of the width.
+- **Stack, don't split.** Put the text above or below the product, not beside it.
+- **Keep to the safe area.** Platforms draw their own UI over the video. Keep anything meant to be read between about 13% and 80% of the height (y 250–1536 at 1080×1920) and out of the right 140px of the lower half.
+- **Hold wrapped headings longer.** A heading that fits one line in landscape often wraps to two or three here. Start the reading time above once the last line has settled.
+
 ## Bias the storyboard toward the user flow
 
 If Step 1 question 9 identified a real user flow, the **centerpiece scenes must show that flow** — not just landing-page recreations.
